@@ -1,0 +1,21 @@
+{
+    "status": "Completed",
+    "results": [
+        {
+            "status": "Unsupported",
+            "claim": "The model accuracy was 80%."
+        },
+        {
+            "status": "Unsupported",
+            "claim": "The model precision was 90%."
+        },
+        {
+            "status": "Unsupported",
+            "claim": "The model recall was 80%."
+        },
+        {
+            "status": "Unsupported",
+            "claim": "The model F1 score was 85%."
+        }
+    ]
+}

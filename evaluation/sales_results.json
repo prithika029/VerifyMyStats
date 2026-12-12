@@ -1,0 +1,84 @@
+{
+    "status": "Completed",
+    "results": [
+        {
+            "column": "sales",
+            "operation": "sum",
+            "claimed_value": 228000.0,
+            "actual_value": 228000.0,
+            "difference": 0.0,
+            "status": "Verified",
+            "claim": "Total annual sales were $228,000."
+        },
+        {
+            "column": "sales",
+            "operation": "mean",
+            "claimed_value": 19000.0,
+            "actual_value": 19000.0,
+            "difference": 0.0,
+            "status": "Verified",
+            "claim": "Average monthly sales were $19,000."
+        },
+        {
+            "column": "sales",
+            "operation": "max",
+            "claimed_value": 32000.0,
+            "actual_value": 32000.0,
+            "difference": 0.0,
+            "status": "Verified",
+            "claim": "Highest monthly sales were $32,000."
+        },
+        {
+            "column": "sales",
+            "operation": "min",
+            "claimed_value": 12000.0,
+            "actual_value": 10000.0,
+            "difference": 2000.0,
+            "status": "Incorrect",
+            "claim": "Lowest monthly sales were $12,000."
+        },
+        {
+            "column": "advertising",
+            "operation": "sum",
+            "claimed_value": 31100.0,
+            "actual_value": 31100.0,
+            "difference": 0.0,
+            "status": "Verified",
+            "claim": "Total annual advertising expenditure was $31,100."
+        },
+        {
+            "column": "orders",
+            "operation": "sum",
+            "claimed_value": 2300.0,
+            "actual_value": 2245.0,
+            "difference": 55.0,
+            "status": "Incorrect",
+            "claim": "Total number of orders was 2,300."
+        },
+        {
+            "status": "Unsupported",
+            "claim": "Sales increased by 220% from January to December."
+        },
+        {
+            "status": "Unsupported",
+            "claim": "Sales decreased by 10% from July to August."
+        },
+        {
+            "columns": [
+                "advertising",
+                "sales"
+            ],
+            "operation": "correlation",
+            "claimed_direction": "positive",
+            "actual_value": 0.9958662241073254,
+            "actual_direction": "positive",
+            "status": "Verified",
+            "claim": "Advertising expenditure and sales are positively correlated."
+        },
+        {
+            "status": "Requires Review",
+            "reason": "Causal claims require additional evidence.",
+            "claim": "Increased advertising expenditure caused an increase in sales."
+        }
+    ]
+}

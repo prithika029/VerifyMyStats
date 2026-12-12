@@ -1,0 +1,7 @@
+The classification model achieved an accuracy of 80%.
+
+The model achieved a precision of 90%.
+
+The recall of the model was 80%.
+
+The F1 score of the model was 85%.

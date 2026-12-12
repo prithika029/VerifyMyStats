@@ -1,0 +1,19 @@
+The total annual sales were $228,000.
+
+The average monthly sales were $19,000.
+
+The highest monthly sales were $32,000.
+
+The lowest monthly sales were $12,000.
+
+The total annual advertising expenditure was $31,100.
+
+The total number of orders was 2,300.
+
+Sales increased by 220% from January to December.
+
+Sales decreased by 10% from July to August.
+
+Advertising expenditure and sales are positively correlated.
+
+Increased advertising expenditure caused an increase in sales.
